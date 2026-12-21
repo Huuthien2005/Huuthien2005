@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 240 commits, 18 prs, 7 issues, 12 stars, 9 repos (sample data)"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Python 52%, Vue 17%, JavaScript 13%, CSS 9%, HTML 6%, Shell 3% (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 59 commits, 4 prs, 0 issues, 2 stars, 13 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 47%, Python 16%, Java 10%, JavaScript 7%, C# 6%, Other 14%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="764 contributions in the past year. Current streak 1 days, longest streak 6 days (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="23 contributions in the past year. Current streak 1 days, longest streak 2 days"></picture>
 </p>
 
 <p align="center">
@@ -33,6 +33,10 @@
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="cinematch: Movie recommender comparing classic ML, computer vision, and a hybrid of the two. In progress."></picture>
 <a href="https://github.com/nibab-boo/Meal-Planner-FE"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="meal-planner: Team web app for planning meals. I built the FastAPI backend behind the Vue frontend."></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Huuthien2005"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
 </p>
 
 <p align="center">

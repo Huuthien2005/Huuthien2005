@@ -1,16 +1,40 @@
-## Hi there 👋
+<!-- Made by profile/render.mjs. Edit profile/config.json instead. -->
 
-<!--
-**Huuthien2005/Huuthien2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Thien, Machine learning student at Algoma University, Toronto, Canada"></picture>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About Thien: Building CineMatch, a hybrid movie recommender. Learning graph-based recommendation (DualGNN). Finished a credit card fraud detection study. Built Deservia at the Brampton AI Hackathon"></picture>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, PyTorch, scikit-learn, Java, SQL, FastAPI, Docker, Vue, JavaScript, HTML, CSS, GitHub"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 240 commits, 18 prs, 7 issues, 12 stars, 9 repos (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Python 52%, Vue 17%, JavaScript 13%, CSS 9%, HTML 6%, Shell 3% (sample data)"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="764 contributions in the past year. Current streak 1 days, longest streak 6 days (sample data)"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="deservia: Matches tenants with landlords using a machine learning model. Selected to move forward at a hackathon."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="credit-card-fraud-detection: Compares models and ways to handle rare fraud cases, building on the Self-paced Ensemble paper."></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="cinematch: Movie recommender comparing classic ML, computer vision, and a hybrid of the two. In progress."></picture>
+<a href="https://github.com/nibab-boo/Meal-Planner-FE"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="meal-planner: Team web app for planning meals. I built the FastAPI backend behind the Vue frontend."></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date"></picture>
+</p>

@@ -1,0 +1,78 @@
+{
+  "username": "",
+  "name": "Thien",
+  "role": "Machine learning student at Algoma University",
+  "location": "Toronto, Canada",
+  "photo": "profile/photo.jpg",
+  "photoCrop": { "x": 0.12, "y": 0.06, "size": 0.76 },
+  "about": [
+    { "message": "Building CineMatch, a hybrid movie recommender", "date": "now" },
+    { "message": "Learning graph-based recommendation (DualGNN)", "date": "now" },
+    { "message": "Finished a credit card fraud detection study", "date": "Dec 2026" },
+    { "message": "Built Deservia at the Brampton AI Hackathon", "date": "Nov 2026" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "SQL", "icon": "database" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Vue", "icon": "vuedotjs" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    {
+      "name": "deservia",
+      "link": "",
+      "description": "Matches tenants with landlords using a machine learning model. Selected to move forward at a hackathon.",
+      "language": "Python",
+      "tags": ["machine learning", "backend"]
+    },
+    {
+      "name": "credit-card-fraud-detection",
+      "link": "",
+      "description": "Compares models and ways to handle rare fraud cases, building on the Self-paced Ensemble paper.",
+      "language": "Python",
+      "tags": ["imbalanced data", "SMOTE", "SHAP"]
+    },
+    {
+      "name": "cinematch",
+      "link": "",
+      "description": "Movie recommender comparing classic ML, computer vision, and a hybrid of the two. In progress.",
+      "language": "Python",
+      "tags": ["recommender", "vision"]
+    },
+    {
+      "name": "meal-planner",
+      "link": "https://github.com/nibab-boo/Meal-Planner-FE",
+      "description": "Team web app for planning meals. I built the FastAPI backend behind the Vue frontend.",
+      "language": "Vue",
+      "tags": ["FastAPI", "team project"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "github", "url": "" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "" },
+    { "name": "Instagram", "icon": "instagram", "url": "" },
+    { "name": "Email", "icon": "email", "url": "" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F8FAFD", "border": "#D9E1EE", "text": "#1F2A3D", "secondary": "#55637B",
+      "squares": ["#E7EDF6", "#C6D5EC", "#98B2DC", "#6485C0", "#3F5C97"],
+      "highlight": "#C8703F",
+      "languages": ["#6485C0", "#5FA38C", "#D9A54A", "#CF7F86", "#957FC0", "#9AA5B6"]
+    },
+    "dark": {
+      "card": "#151B26", "border": "#2B3547", "text": "#E7EDF6", "secondary": "#9FADC3",
+      "squares": ["#212A3A", "#2F4365", "#466494", "#7093CB", "#A9C3EE"],
+      "highlight": "#F0B088",
+      "languages": ["#7F9FD6", "#7CC0A8", "#E3BC72", "#E09BA1", "#B09CD9", "#8391A6"]
+    }
+  }
+}
